@@ -134,3 +134,10 @@ Not changed: the cookie policy (the beacon sets no cookies), the terms and every
 Verified: the diff is limited to those 5 lines. The Cloudflare preview of the page is checked in the PR.
 Needs PARADOX: merge. This is plain-language text, not legal advice; the page's own note already says to have it reviewed by an attorney.
 Cost: low.
+
+## 2026-12-24 — Claude — claude/premiere-card — PR OPEN (merge by Claude approved by PARADOX, this pull request only)
+Task: Add a "World premiere tonight" card linking to the film at the top of the front page, merge it and publish it.
+Changed: `studio/index.html` adds the `#premiere` section above the tees. `studio/home.css` adds its styles at the end. `studio/home.js` changes the card to "Now playing on YouTube" by itself at the start time in `data-premiere`. New picture `studio/images/one-heartbeat-cover.webp`, the approved film cover.
+Verified: local copy at phone and desktop size: axe (WCAG 2.0/2.1 A and AA) 0 violations, the keyboard reaches the link with a visible focus ring, the change at the start time works with the page left open, no outside request before a cookie choice (the card is a plain link, no embed). Not checked: a physical phone.
+Needs PARADOX: nothing now. The rule that PARADOX merges stays; this was a one-time approval. Later: say when the card should come down.
+Cost: small.

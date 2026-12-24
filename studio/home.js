@@ -6,6 +6,18 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const $$ = selector => [...document.querySelectorAll(selector)];
 
+  // 0. Premiere card: "tonight" becomes "now playing" by itself the moment the film starts.
+  const premiere = document.querySelector('[data-premiere]');
+  if (premiere) {
+    const nowPlaying = () => {
+      premiere.querySelector('h2').innerHTML = 'Now playing <span class="grad">on YouTube.</span>';
+      premiere.querySelector('.premiere-when').textContent = 'The full short film';
+      premiere.querySelector('.premiere-cta').textContent = 'Watch the film';
+    };
+    const wait = Date.parse(premiere.dataset.premiere) - Date.now();
+    if (wait <= 0) nowPlaying(); else if (wait < 864e5) setTimeout(nowPlaying, wait);
+  }
+
   // 1. Reveal. Everything is visible without this; it only adds the rise-in as a section arrives.
   const items = $$('.rv');
   const reveal = element => element.classList.add('is-in');
