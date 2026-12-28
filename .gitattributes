@@ -1,0 +1,2 @@
+# Fixed line endings keep the published digest true on every machine.
+studio/.well-known/** text eol=lf

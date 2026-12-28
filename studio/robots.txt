@@ -1,4 +1,7 @@
+# PARADOX. Search engines and AI assistants are welcome to read, cite and link to this site.
+# Content signals: search = show in search results, ai-input = use in AI answers, ai-train = train models.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-Sitemap: https://paradox-ai-creatives.pages.dev/sitemap.xml
+Sitemap: https://ridetheparadox.com/sitemap.xml

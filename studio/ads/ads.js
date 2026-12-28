@@ -78,7 +78,7 @@
 
   let analyticsStarted = false;
   function startAnalytics() {
-    if (analyticsStarted || read('pdxCookies') !== 'all' || location.hostname !== 'paradox-ai-creatives.pages.dev') return;
+    if (analyticsStarted || read('pdxCookies') !== 'all' || !['ridetheparadox.com', 'www.ridetheparadox.com', 'paradox-ai-creatives.pages.dev'].includes(location.hostname)) return;
     analyticsStarted = true;
     window.PDX_SUPPRESS_BAR = true;
     window.PDX_AD_MEASUREMENT = read('pdxAdMeasurement') === 'yes';

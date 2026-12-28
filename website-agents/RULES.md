@@ -20,7 +20,7 @@ Two static sites, no build step, no dependencies.
 | Path | Site | Served by | Live address |
 |---|---|---|---|
 | `/` (root) | Link-in-bio page behind the Instagram and Facebook bios | GitHub Pages | https://ridetheparadox.github.io/ |
-| `/studio/` | The PARADOX studio portfolio: 94 films, hire enquiry, legal pages | Cloudflare Pages, project `paradox-ai-creatives` | https://paradox-ai-creatives.pages.dev/ |
+| `/studio/` | The PARADOX studio portfolio: 94 films, hire enquiry, legal pages | Cloudflare Pages, project `paradox-ai-creatives` | https://ridetheparadox.com/ (main address since 2026-12-27; https://paradox-ai-creatives.pages.dev/ still works) |
 
 `_config.yml` excludes `studio/` from GitHub Pages. Cloudflare serves `studio/` as its root.
 The older Netlify site (`paradox-ai-creatives.netlify.app`) is legacy; do not link to it.
@@ -44,7 +44,8 @@ curated films, private pricing. It is a portfolio, not a blog and not a shop.
 5. **Media is byte-identical or absent.** Never re-encode, compress, rename, crop or "optimise"
    anything in `studio/clips/`, `studio/posters/` or `studio/images/`. New media is added only
    when the owner names the file. Nothing is generated.
-6. **`ridetheparadox.com` does not exist.** The owner never owned it. Never reference it.
+6. **`ridetheparadox.com` is the main address.** The owner bought it on 2026-12-27. Canonical links,
+   the sitemap and structured data use it. Never remove the `pages.dev` address: his bio links use it.
 7. **Analytics stays consent-gated.** GA4 `G-LRQBSDTF9T` loads only after the visitor accepts,
    via `localStorage.pdxCookies`. Do not add trackers, pixels or third-party scripts.
 8. **No secrets, ever.** This is a public repository. No tokens, keys, emails other than the
@@ -56,7 +57,12 @@ curated films, private pricing. It is a portfolio, not a blog and not a shop.
 - **Video streaming.** `studio/_worker.js` serves `/clips/*` with HTTP byte ranges so mobile
   seeking works. It contains `VIDEO_SIZES`, a table of every clip's exact byte length.
   **If any clip is added, removed or replaced, `VIDEO_SIZES` must be regenerated** from the real
-  files or playback breaks. `studio/_routes.json` limits the worker to `/clips/*`; leave it.
+  files or playback breaks. `studio/_routes.json` limits the worker to
+  `/clips/*`, the paid downloads and the five pages in `MARKDOWN_PAGES`; keep the two lists the same.
+- **AI assistants.** `llms.txt`, `robots.txt`, `sitemap.xml`, the structured data in `index.html`,
+  `agent-tools.js` and `.well-known/agent-skills/` tell assistants what the studio does. When a product,
+  price or service changes on the page, change it there too. If `SKILL.md` changes, update its sha256
+  in `index.json`. The Markdown version of each page is made from the live HTML, so it needs no upkeep.
 - **The collection.** `studio/collection.json` lists every film with its poster. Keep it in
   sync with the files on disk; every entry needs an existing clip and an existing poster.
 - **The entry gate.** Visitors acknowledge before films play; ambient films are posters until

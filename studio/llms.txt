@@ -1,17 +1,41 @@
 # PARADOX
 
-> PARADOX is an independent AI video production studio. It makes cinematic brand films, AI-generated video ads, music videos and original characters for brands, agencies, artists and small businesses, worldwide. Every project is quoted individually, includes one revision round, and all imagery is openly labelled as AI-generated.
+> PARADOX is an independent AI video production studio and the home of the Paradox Universe, an original sci-fi world led by the alien character Subject 8. The studio makes cinematic brand films, AI-generated video ads, music videos and original characters for brands, agencies, artists and small businesses, worldwide. All imagery is openly labelled as AI-generated.
+
+Base URL: https://ridetheparadox.com/
+
+- Client work is quoted individually by email. There is no public price list for services.
+- The home page and the service pages return Markdown when requested with `Accept: text/markdown`.
 
 ## Services
-- [AI video production for brands and agencies](https://paradox-ai-creatives.pages.dev/ai-video-production-company/): brand films, AI commercials, social video ads, white-label agency work
-- [AI video ads for small businesses](https://paradox-ai-creatives.pages.dev/ads/): 6 to 30 second ads for products, restaurants, property, apps and local services
-- [AI music videos](https://paradox-ai-creatives.pages.dev/ai-music-video-creator/): music videos, visualizers and vertical cuts for artists and labels
-- [AI character design and concept art](https://paradox-ai-creatives.pages.dev/ai-character-design/): original characters with reference sheets, world concept art
+- [AI video production for brands and agencies](https://ridetheparadox.com/ai-video-production-company/): brand films, AI commercials, social video ads, white-label agency work
+- [AI video ads for small businesses](https://ridetheparadox.com/ads/): 6 to 30 second ads for products, restaurants, property, apps and local services
+- [AI music videos](https://ridetheparadox.com/ai-music-video-creator/): music videos, visualizers and vertical cuts for artists and labels
+- [AI character design and concept art](https://ridetheparadox.com/ai-character-design/): original characters with reference sheets, world concept art
+
+## Films
+- [ONE HEARTBEAT](https://youtu.be/y4QNV4Ont64): sci-fi short film starring Subject 8, on YouTube
+- [Film archive](https://ridetheparadox.com/#films): the studio's AI films
+- [Film list as JSON](https://ridetheparadox.com/collection.json): title, video and poster path of each film in the archive
+
+## Products
+- [Make your own AI character clip](https://ridetheparadox.com/#course): downloadable course, 32 pages, $29.99
+- [Subject 8 Wallpaper Pack](https://ridetheparadox.com/#shop): 12 lock screens in 4K, $3
+- [The Subject 8 Reset](https://ridetheparadox.com/#shop): a 7-day calm workbook, $12
+- [Clothing and phone cases](https://ridetheparadox.com/#shop): links to the PARADOX stores
 
 ## Contact
-- [Enquiry form](https://paradox-ai-creatives.pages.dev/#enquire): private quote by email
+- [Enquiry form](https://ridetheparadox.com/#enquire): for a private quote by email
+
+## Official profiles
+- [YouTube](https://www.youtube.com/@paradox_ai_creatives)
+- [Instagram](https://www.instagram.com/paradox_ai_creatives/)
+- [TikTok](https://www.tiktok.com/@ridetheparadox)
+- [Facebook](https://www.facebook.com/profile.php?id=61584315545609)
 
 ## Policies
-- [AI disclosure](https://paradox-ai-creatives.pages.dev/ai-disclosure.html)
-- [Privacy](https://paradox-ai-creatives.pages.dev/privacy.html)
-- [Terms](https://paradox-ai-creatives.pages.dev/terms.html)
+- [AI disclosure](https://ridetheparadox.com/ai-disclosure)
+- [Privacy](https://ridetheparadox.com/privacy)
+- [Terms](https://ridetheparadox.com/terms)
+- [Copyright notices](https://ridetheparadox.com/dmca)
+- [Accessibility](https://ridetheparadox.com/accessibility)

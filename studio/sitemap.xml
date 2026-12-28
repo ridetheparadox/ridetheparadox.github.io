@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://paradox-ai-creatives.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/dmca.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/ai-disclosure.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/cookies.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/accessibility.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/ads/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/ai-video-production-company/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/ai-music-video-creator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://paradox-ai-creatives.pages.dev/ai-character-design/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ridetheparadox.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ridetheparadox.com/ads/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://ridetheparadox.com/ai-video-production-company/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://ridetheparadox.com/ai-music-video-creator/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ridetheparadox.com/ai-character-design/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ridetheparadox.com/ai-disclosure</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://ridetheparadox.com/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://ridetheparadox.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://ridetheparadox.com/dmca</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ridetheparadox.com/cookies</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ridetheparadox.com/accessibility</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>
