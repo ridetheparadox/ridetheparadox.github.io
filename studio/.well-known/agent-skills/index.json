@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "paradox-studio",
+      "type": "skill-md",
+      "description": "Find information about PARADOX, an AI video production studio, and help a person watch its films, buy its digital products or ask for a quote. Use when someone wants AI video ads, brand films, music videos, original AI characters, or anything about Subject 8 and the Paradox Universe.",
+      "url": "/.well-known/agent-skills/paradox-studio/SKILL.md",
+      "digest": "sha256:2d892d84b17a4e159aa90175bab15e73d9000e8014f4110d904c0d65cc9833c0"
+    }
+  ]
+}

@@ -4,7 +4,12 @@
     "/clips/*",
     "/reset/*",
     "/wallpapers/*",
-    "/course/*"
+    "/course/*",
+    "/",
+    "/ads/",
+    "/ai-video-production-company/",
+    "/ai-music-video-creator/",
+    "/ai-character-design/"
   ],
   "exclude": []
 }
