@@ -445,3 +445,11 @@ html.motion-paused .pill,html.motion-paused .submit-button,html.motion-paused .p
 .premiere-link img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 22px 60px rgba(0,0,0,.6),0 0 60px rgba(255,140,40,.14)}
 .premiere-link .pill{margin-top:22px}
 @media (max-width:700px){.premiere{padding-top:20px;padding-bottom:26px}.premiere-link{margin-top:14px}.premiere-link .pill{margin-top:16px;min-height:50px;width:100%}}
+/* The film before it sits right under the premiere card, one size smaller (2026-12-29). */
+.premiere-when span{display:inline-block}
+#premiere .premiere-link{max-width:840px;margin-top:16px}
+.premiere-name{margin-top:10px;font-family:var(--head);font-weight:600;font-size:clamp(17px,1.6vw,22px);color:#f3f6fc}
+.premiere-name + .sub{margin-top:4px}
+.premiere-second{padding-top:clamp(18px,2.4vw,34px)}
+.premiere-second h2{font-size:clamp(26px,3.2vw,42px)}
+.premiere-second .premiere-link{max-width:640px}
