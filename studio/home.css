@@ -453,3 +453,7 @@ html.motion-paused .pill,html.motion-paused .submit-button,html.motion-paused .p
 .premiere-second{padding-top:clamp(18px,2.4vw,34px)}
 .premiere-second h2{font-size:clamp(26px,3.2vw,42px)}
 .premiere-second .premiere-link{max-width:640px}
+
+/* Sales note beside the buy buttons */
+.final-note{display:block;font-size:13px;line-height:1.3;color:#d5dcea}
+.sticky-buy .final-note{font-size:12px}
