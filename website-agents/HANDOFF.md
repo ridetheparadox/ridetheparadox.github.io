@@ -159,3 +159,10 @@ Verified: local copy at phone and desktop size: axe (WCAG 2.0/2.1 A and AA) 0 vi
 Added on the same day: the button opens the premiere page itself, `studio/index.html` describes the episode for search engines and `studio/llms.txt` lists it.
 Needs PARADOX: merge.
 Cost: small.
+
+## 2026-12-29 — Claude — claude/downloads-final-sale — PR OPEN (merge by Claude approved by PARADOX, this pull request only)
+Task: PARADOX ruled that all sales of digital downloads are final and asked for it on the Terms page and next to the buy buttons, merged and published by Claude.
+Changed: `studio/terms.html` has a new section 5, Digital downloads, in wording PARADOX approved; the later sections move up one number and the date is updated. `studio/index.html` says "Digital download. All sales final." beside the course, wallpaper pack and workbook buy buttons. `studio/home.css` adds the style for it at the end.
+Verified: branch preview at phone and desktop size with axe (WCAG 2.0/2.1 A and AA) before the merge; results are in the pull request. Not checked: a physical phone.
+Needs PARADOX: nothing. The rule that PARADOX merges stays; this was a one-time approval.
+Cost: small.
