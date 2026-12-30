@@ -156,5 +156,6 @@ Cost: medium.
 Task: PARADOX asked to show the BELLUSIAN Episode One premiere with its time at the top of the front page, and ONE HEARTBEAT right below it as the second film with its YouTube link.
 Changed: `studio/index.html` gives the `#premiere` card the new series, episode, date and time (`data-premiere` is December 30, noon Pacific) and adds `#one-heartbeat` under it, one size smaller. `studio/home.js` changes the top card to "Episode One is out now" by itself at the start time. `studio/home.css` adds the styles at the end. New picture `studio/images/bellusian-episode-one-cover.webp`.
 Verified: local copy at phone and desktop size: axe (WCAG 2.0/2.1 A and AA) 0 violations, both links reached by keyboard with a visible focus ring, no script errors, no sideways scroll, no outside request before a cookie choice, the change at the start time with the page left open. Not checked: a physical phone.
-Needs PARADOX: merge. The button opens the YouTube channel until the premiere page exists; then its link is swapped in a second small pull request.
+Added on the same day: the button opens the premiere page itself, `studio/index.html` describes the episode for search engines and `studio/llms.txt` lists it.
+Needs PARADOX: merge.
 Cost: small.

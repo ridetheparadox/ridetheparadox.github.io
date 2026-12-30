@@ -14,6 +14,7 @@ Base URL: https://ridetheparadox.com/
 - [AI character design and concept art](https://ridetheparadox.com/ai-character-design/): original characters with reference sheets, world concept art
 
 ## Films
+- [BELLUSIAN, Episode One](https://youtu.be/ZpPs9fj46bM): sci-fi series, first episode "AURELIS: The Independent City-State", world premiere December 30, 2026 at 12 PM Pacific, on YouTube
 - [ONE HEARTBEAT](https://youtu.be/y4QNV4Ont64): sci-fi short film starring Subject 8, on YouTube
 - [Film archive](https://ridetheparadox.com/#films): the studio's AI films
 - [Film list as JSON](https://ridetheparadox.com/collection.json): title, video and poster path of each film in the archive
